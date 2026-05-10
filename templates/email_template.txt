@@ -1,0 +1,10 @@
+Hello {name},
+
+This is a reminder regarding:
+
+{message}
+
+Scheduled Date: {date}
+
+Thank You,
+Automation Team
